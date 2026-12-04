@@ -1,4 +1,4 @@
-# Code Walkthrough
+# Code Walkthrough for AI
 
 Turn static code snippets into **interactive step-by-step walkthroughs** inside Obsidian — complete with active line highlighting, live variable diffs, console output, and built-in data structure visualizers (`Array`, `Stack`, `Queue`, `Linked List`, and SVG `Graph`).
 
@@ -196,13 +196,13 @@ Code to explain:
 
 ### From Obsidian Community Plugins
 1. Open **Settings → Community plugins → Browse**.
-2. Search for **Code Walkthrough**.
+2. Search for **Code Walkthrough for AI**.
 3. Install and enable the plugin.
 
 ### Manual Installation
 1. Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](../../releases/latest).
 2. Place them inside `<YourVault>/.obsidian/plugins/code-walkthrough/`.
-3. Reload Obsidian and enable **Code Walkthrough** in **Settings → Community plugins**.
+3. Reload Obsidian and enable **Code Walkthrough for AI** in **Settings → Community plugins**.
 
 ## Building from Source
 

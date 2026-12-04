@@ -1,6 +1,6 @@
 {
   "name": "obsidian-code-walkthrough",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn static code blocks into interactive step-by-step walkthroughs with live variables and data structure visualizers (arrays, stacks, queues, linked lists, graphs).",
   "main": "main.js",
   "scripts": {
