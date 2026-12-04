@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-code-walkthrough",
+  "version": "1.0.0",
+  "description": "Turn static code blocks into interactive step-by-step walkthroughs with live variables and data structure visualizers (arrays, stacks, queues, linked lists, graphs).",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "code-walkthrough",
+    "algorithms",
+    "data-structures",
+    "visualization"
+  ],
+  "author": "TheoCerveraLede",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.3.3"
+  }
+}

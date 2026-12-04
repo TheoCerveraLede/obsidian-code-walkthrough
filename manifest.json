@@ -1,0 +1,10 @@
+{
+  "id": "code-walkthrough",
+  "name": "Code Walkthrough",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Turn static code blocks into interactive step-by-step walkthroughs with live variables and data structure visualizers (arrays, stacks, queues, linked lists, graphs).",
+  "author": "TheoCerveraLede",
+  "authorUrl": "https://github.com/TheoCerveraLede",
+  "isDesktopOnly": false
+}
