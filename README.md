@@ -4,6 +4,8 @@ Turn static code snippets into **interactive step-by-step walkthroughs** inside 
 
 Designed so **both humans and AI assistants** can explain code clearly inside plain, 100% offline Markdown notes.
 
+> **Author:** [TheoCerveraLede](https://github.com/TheoCerveraLede) · **GitHub Repository:** [obsidian-code-walkthrough](https://github.com/TheoCerveraLede/obsidian-code-walkthrough)
+
 ---
 
 ## Showcase
@@ -216,6 +218,8 @@ npm install
 npm run build
 ```
 
-## License
+## Author & License
+
+Created by [TheoCerveraLede](https://github.com/TheoCerveraLede) — issues, feedback, and contributions are welcome on [GitHub](https://github.com/TheoCerveraLede/obsidian-code-walkthrough).
 
 MIT © [TheoCerveraLede](https://github.com/TheoCerveraLede)

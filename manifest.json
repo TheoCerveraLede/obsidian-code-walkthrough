@@ -1,7 +1,7 @@
 {
   "id": "code-walkthrough",
   "name": "Code Walkthrough for AI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.5.0",
   "description": "Turn static code blocks into interactive step-by-step walkthroughs with live variables and data structure visualizers (arrays, stacks, queues, linked lists, graphs).",
   "author": "TheoCerveraLede",
