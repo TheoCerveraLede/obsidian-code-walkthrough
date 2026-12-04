@@ -8,6 +8,11 @@ Designed so **both humans and AI assistants** can explain code clearly inside pl
 
 ## Showcase
 
+### Simple Sequential Code — Line-by-Line Explanation (Python)
+You don't need complex data structures to benefit from Code Walkthrough — explain everyday functions and sequential scripts line by line with live variables and console output.
+
+![Simple Sequential Python Line-by-Line Walkthrough](https://raw.githubusercontent.com/TheoCerveraLede/obsidian-code-walkthrough/main/docs/media/python-sequential.gif)
+
 ### Binary Search — Array, Color-Coded Pointers & Live Variable Diffs
 Step through sorted search ranges with stacked `l / mid / r` pointers, dimmed eliminated halves, and `old → new` variable change badges.
 
